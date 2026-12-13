@@ -27,6 +27,10 @@ bun run check
 bun run build
 ```
 
+## Deploy
+
+Pushes to `main` build the site with `@sveltejs/adapter-static` and deploy it to GitHub Pages through `.github/workflows/deploy.yml`. The workflow automatically sets the project-page base path to the repository name.
+
 ## Stack
 
 - [SvelteKit](https://svelte.dev/docs/kit)
@@ -36,4 +40,4 @@ bun run build
 
 ## Before launch
 
-The contact email is currently set to `hello@dereklochinski.com` in `src/routes/+page.svelte`. Swap it for the real inbox, then plug in the adapter for wherever this ends up living.
+The contact email is currently set to `hello@dereklochinski.com` in `src/routes/+page.svelte`. Swap it for the real inbox if needed.
